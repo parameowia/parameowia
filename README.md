@@ -26,7 +26,7 @@
 <br>
 <br>
 <details>
- <summary>✦</summary>
+ <summary>✶</summary>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Alice&duration=1&color=BDCEFF&center=true&vCenter=true&repeat=false&width=435&lines=%E2%9F%A1+nominations" alt="Typing SVG" /></a>
 
 <br>
