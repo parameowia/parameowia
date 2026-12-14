@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://file.garden/aoZcQsbH5m5bERAE/Bow" width="20" height="20" />
-<a href="https://hits.sh/github.com/parameowia/"><img alt="counter" src="https://hits.sh/github.com/parameowia.svg?label=truth%20tellers&extraCount=808&color=C1DBEA&labelColor=323A93&style=plastic"/> </a>
+<a href="https://hits.sh/github.com/parameowia/"><img alt="counter" src="https://hits.sh/github.com/parameowia.svg?label=truth%20tellers&extraCount=808&color=C9DCE2&labelColor=323A93&style=plastic"/> </a>
 
 <br>
 <br>
